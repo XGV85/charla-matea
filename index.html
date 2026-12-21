@@ -8,11 +8,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
+html,body{max-width:100%;overflow-x:hidden}
+.ayuda{font-size:.8rem;color:#6b5a60;margin-top:4px}
 body{font-family:Montserrat,system-ui,sans-serif;color:#2a1d22;background:#fff;line-height:1.45}
 header{padding:18px 20px 14px;border-bottom:1px solid #eadde1;text-align:center}
 header img{max-width:min(420px,92%);height:auto}
 main{max-width:620px;margin:0 auto;padding:28px 20px 40px}
-.kick{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#BC955C}
+.kick{overflow-wrap:anywhere;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#BC955C}
 h1{font-size:clamp(1.9rem,7vw,2.6rem);font-weight:900;color:#8A1E2F;line-height:1.02;margin:6px 0 10px}
 .sub{color:#6b5a60;font-weight:500}
 .emos{display:flex;justify-content:space-between;gap:6px;margin:22px 0 26px}
@@ -40,8 +42,10 @@ footer{max-width:620px;margin:0 auto;padding:0 20px 34px;font-size:.74rem;color:
     <figure><img src="enojo.png" alt=""><span style="color:#A63A23">Enojo</span></figure>
     <figure><img src="alegria.png" alt=""><span style="color:#BF8513">Alegría</span></figure>
   </div>
-  <a class="btn" href="Presentacion_MATEA_emociones_basicas.pdf" download><div><b>Presentación</b><span>PDF · 17 diapositivas</span></div><i>↓</i></a>
-  <a class="btn sec" href="Hoja_ejercicio_MATEA.pdf" download><div><b>Hoja del ejercicio MATEA</b><span>PDF · tamaño carta, lista para imprimir</span></div><i>↓</i></a>
+  <a class="btn" href="Presentacion_MATEA_emociones_basicas.pdf" target="_blank" rel="noopener"><div><b>Presentación</b><span>PDF · 17 diapositivas</span></div><i>↗</i></a>
+  <a class="btn sec" href="Hoja_ejercicio_MATEA.pdf" target="_blank" rel="noopener"><div><b>Hoja del ejercicio MATEA</b><span>PDF · tamaño carta, lista para imprimir</span></div><i>↗</i></a>
+  <a class="btn sec" href="MATEA_presentacion_y_hoja.pdf" target="_blank" rel="noopener"><div><b>Todo en un solo PDF</b><span>Presentación y hoja juntas · 18 páginas</span></div><i>↗</i></a>
+  <p class="ayuda">Al tocar un botón, el PDF se abre en tu celular. Para guardarlo, usa la opción «Compartir» o «Descargar» de tu navegador.</p>
 </main>
 <footer>Ejercicio basado en Muñoz Polit, M. (2009). <i>Emociones, sentimientos y necesidades. Una aproximación humanista</i>. Instituto Humanista de Psicoterapia Gestalt.<br>Secretaría de las Mujeres del Gobierno del Estado de Puebla.</footer>
 </body>
